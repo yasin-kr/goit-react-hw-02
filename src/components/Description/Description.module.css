@@ -1,0 +1,24 @@
+.description__container {
+  width: min(100%, 760px);
+  margin: 32px auto 20px;
+  padding: 32px 28px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #156874 0%, #104e58 100%);
+  color: #ede6e6;
+  box-shadow: 0 18px 40px rgba(21, 104, 116, 0.28);
+  border: 1px solid rgba(237, 230, 230, 0.28);
+}
+
+.description__header {
+  margin-bottom: 16px;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.description__paragraph {
+  max-width: 40ch;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.6;
+  color: rgba(237, 230, 230, 0.92);
+}
